@@ -40,7 +40,7 @@ Below are the required software programs and instructions for installing and usi
 
 9. Place the `Collisions.csv` file into the `data` directory of this repo
 
-10. Process the raw data: `python3 app.py`
+10. Process the raw data: `python3 python/main.py`
 
 11. Launch an `HTTP` server: `python3 -m http.server`
 
